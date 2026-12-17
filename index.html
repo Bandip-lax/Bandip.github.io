@@ -28,6 +28,7 @@ const ME = {
 
   // The Projects section appears once you add one. Copy this line without the //
   projects: [
+    { title: "Login Page UI (demo)", image: "login-preview.jpg", github: "https://github.com/Bandip-lax/bandip-lax.github.io/blob/main/login.html", demo: "login.html" },
     // { title: "Project name", image: "project1.jpg", github: "https://github.com/...", demo: "https://..." },
   ]
 };
@@ -110,6 +111,7 @@ main h2::after { content: ""; display: block; width: 58px; height: 2px; margin-t
 /* projects: swipe sideways */
 .slider { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 0 -22px; padding: 0 22px 14px; scroll-padding: 0 22px; }
 .project { flex: 0 0 82%; scroll-snap-align: start; overflow: hidden; background: var(--surface); border: 1px solid var(--line); border-radius: 18px; transition: opacity .8s, transform .8s; }
+.project:only-child { flex-basis: 100%; }
 .project:nth-child(2) { transition-delay: .18s; }
 .project:nth-child(3) { transition-delay: .36s; }
 .project img { display: block; width: 100%; aspect-ratio: 16 / 11; object-fit: cover; background: var(--card); }
